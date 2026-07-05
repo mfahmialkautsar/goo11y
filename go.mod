@@ -1,6 +1,6 @@
 module github.com/mfahmialkautsar/goo11y
 
-go 1.25.9
+go 1.25.11
 
 require (
 	github.com/creasty/defaults v1.8.0
